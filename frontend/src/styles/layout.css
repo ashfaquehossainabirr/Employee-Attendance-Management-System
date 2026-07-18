@@ -191,7 +191,7 @@
   padding: 0 16px;
   background: var(--color-paper-card);
   border-bottom: 1px solid var(--color-border);
-  position: sticky;
+  position: fixed;
   top: 0;
   z-index: 30;
 }
